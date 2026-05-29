@@ -6,4 +6,5 @@ dist/
 build/
 .venv/
 venv/
-runs/
+# keep example traces in git; ignore any new ones generated locally
+runs/*.json
